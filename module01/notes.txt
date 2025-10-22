@@ -1,0 +1,2 @@
+Module 1 - Hello Git
+Add notes.txt for Module 1
